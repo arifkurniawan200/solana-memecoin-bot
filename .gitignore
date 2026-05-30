@@ -1,0 +1,41 @@
+# Environment
+.env
+.env.local
+
+# Wallet keys
+config/trading_wallet.json
+**/trading_wallet.json
+
+# Data files (runtime generated)
+data/*.json
+!data/.gitkeep
+
+# Logs
+logs/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Cloudflare tunnel
+.cloudflared/
+
+# Hermes agent
+~/.hermes/

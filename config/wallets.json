@@ -1,0 +1,590 @@
+[
+  {
+    "address": "3LYtEmYerFPeXgu1c9Y4553oMk2qVdcxiwWzDjzMkwPx",
+    "label": "🐶 Awkchan",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "EwTNPYTuwxMzrvL19nzBsSLXdAoEmVBKkisN87csKgtt",
+    "label": "🎪 Gake 2",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "D2wBctC1K2mEtA17i8ZfdEubkiksiAH2j8F7ri3ec71V",
+    "label": "🐺 Dior 2",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "Ez2jp3rwXUbaTx7XwiHGaWVgTPFdzJoSg8TopqbxfaJN",
+    "label": "👻 Keano",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "A1QRKMAVzgnkqJyukUhjTkzhiV1kFC8crKwb95mB5qB",
+    "label": "👻 Frankdegods 2",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "9KEShFaBjyBjLVWSXGE6mvWwQbJkkxw1vF2K2R1abKvy",
+    "label": "👻 IT4I",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "76ZUBj1JLz7arTVHSRJok5oSTEqDuVBgySFMVHtzxzZc",
+    "label": "🐋 Larry",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "2fg5QD1eD7rzNNCsvnhmXFm5hqNgwTTG8p7kQ6f3rx6f",
+    "label": "🥤 Cupsey 1",
+    "type": "tracked",
+    "alerts_on": false
+  },
+  {
+    "address": "DuQabFqdC9eeBULVa7TTdZYxe8vK8ct5DZr4Xcf7docy",
+    "label": "👻 Orangie",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "B32QbbdDAyhvUQzjcaM5j6ZVKwjCxAwGH5Xgvb9SJqnC",
+    "label": "👻 Kadeno",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "85mNYgLJDdUWZsR9qzaYSCD4ukbz6PEUp31DteDcwQrQ",
+    "label": "👻 Gas",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "2X4H5Y9C4Fy6Pf3wpq8Q4gMvLcWvfrrwDv2bdR8AAwQv",
+    "label": "🟠 Orangesbs 2",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "BAr5csYtpWoNpwhUjixX7ZPHXkUciFZzjBp9uNxZXJPh",
+    "label": "👨 Jack Duval",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "7VBTpiiEjkwRbRGHJFUz6o5fWuhPFtAmy8JGhNqwHNnn",
+    "label": "👻 Brox",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "4cXnf2z85UiZ5cyKsPMEULq1yufAtpkatmX4j4DBZqj2",
+    "label": "👻 Waiter G",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "DxwDRWxQXDaVZquH3YvCVBQ75nUf16FttQ4q88okn5mc",
+    "label": "👻 Sebi",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "5XVKfruE4Zzeoz3aqBQfFMb5aSscY5nSyc6VwtQwNiid",
+    "label": "👻 Ily",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "4nvNc7dDEqKKLM4Sr9Kgk3t1of6f8G66kT64VoC95LYh",
+    "label": "🐍 Mamba",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "EHg5YkU2SZBTvuT87rUsvxArGp3HLeye1fXaSDfuMyaf",
+    "label": "🐕 Til",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "G6fUXjMKPJzCY1rveAE6Qm7wy5U3vZgKDJmN1VPAdiZC",
+    "label": "🚙 Clukz",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "D1H83ueSw5Nxy5okxH7VBfV4jRnqAK5Mm1tm3JAj3m5t",
+    "label": "👻 Jeets",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "71PCu3E4JP5RDBoY6wJteqzxkKNXLyE1byg5BTAL9UtQ",
+    "label": "🟣 Ramset",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "DYAn4XpAkN5mhiXkRB7dGq4Jadnx6XYgu8L5b3WGhbrt",
+    "label": "🏥 KayTheDoc",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "As7HjL7dzzvbRbaD3WCun47robib2kmAKRXMvjHkSMB5",
+    "label": "👻 Otta",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "6S8GezkxYUfZy9JPtYnanbcZTMB87Wjt1qx3c6ELajKC",
+    "label": "🎮 Nyhrox",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "AE1xAf6bWqkTNdn6n3g1hnyAH9QdYd84FPqdaUzjAmtM",
+    "label": "👻 Marcell 3",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "EP5mvfhGv6x1XR33Fd8eioiYjtRXAawafPmkz9xBpDvG",
+    "label": "👻 Zemrics",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "6DtEedWf9Wk5hA7Xth82Eq441yf5DA4aGLqaQAVfDokm",
+    "label": "👻 Alon",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "J6TDXvarvpBdPXTaTU8eJbtso1PUCYKGkVtMKUUY8iEa",
+    "label": "🔥 Pain",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "9yYya3F5EJoLnBNKW6z4bZvyQytMXzDcpU5D6yYr4jqL",
+    "label": "👻 Loopier",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "BHREKFkPQgAtDs8Vb1UfLkUpjG6ScidTjHaCWFuG2AtX",
+    "label": "👻 Risk",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "5B79fMkcFeRTiwm7ehsZsFiKsC7m7n1Bgv9yLxPp9q2X",
+    "label": "🔫 Bandit",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "B3wagQZiZU2hKa5pUCj6rrdhWsX3Q6WfTTnki9PjwzMh",
+    "label": "👻 Xander",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "9FNz4MjPUmnJqTf6yEDbL1D4SsHVh7uA8zRHhR5K138r",
+    "label": "👻 Danny",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "8yJFWmVTQq69p6VJxGwpzW7ii7c5J9GRAtHCNMMQPydj",
+    "label": "😭 Lexapro",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "7w7f4P284zJhv3zotjCUmaNsZSsrHQKtpXGBJFq8gdzq",
+    "label": "👻 EQ",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "525LueqAyZJueCoiisfWy6nyh4MTvmF4X9jSqi6efXJT",
+    "label": "🇵🇹 Joji",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "3zD1armVsd4UUDW4RvcaE4ve6oEkmGyHPEjtB7q5Q9LU",
+    "label": "👻 Marcell 2",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "8RfH3LUSed9xM5bh7txdWKZFNbYGB8AeLCaeZjC9kN1o",
+    "label": "👻 Marcell",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "BCagckXeMChUKrHEd6fKFA1uiWDtcmCXMsqaheLiUPJd",
+    "label": "✌️ DV",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "DZAa55HwXgv5hStwaTEJGXZz1DhHejvpb7Yr762urXam",
+    "label": "👻 Ozark",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "xXpRSpAe1ajq4tJP78tS3X1AqNwJVQ4Vvb1Swg4hHQh",
+    "label": "🪛 Aloh 1",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "3BLjRcxWGtR7WRshJ3hL25U3RjWr5Ud98wMcczQqk4Ei",
+    "label": "👻 Sebastian",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "4XMPyWFsYdNcCN4FG8geyytyTeUNacn4QundBzMqbGGT",
+    "label": "👻 Stattics",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "7SDs3PjT2mswKQ7Zo4FTucn9gJdtuW4jaacPA65BseHS",
+    "label": "👻 Insentos",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "5t9xBNuDdGTGpjaPTx6hKd7sdRJbvtKS8Mhq6qVbo8Qz",
+    "label": "🚬 Smokez",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "BtMBMPkoNbnLF9Xn552guQq528KKXcsNBNNBre3oaQtr",
+    "label": "💣 Letterbomb",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "m7Kaas3Kd8FHLnCioSjCoSuVDReZ6FDNBVM6HTNYuF7",
+    "label": "👻 Ferb",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "8MaVa9kdt3NW4Q5HyNAm1X5LbR8PQRVDc1W8NMVK88D5",
+    "label": "🦆 Daumen",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "4S9U8HckRngscHWrW418cG6Suw62dhEZzmyrT2hxSye5",
+    "label": "👻 Polar",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "4YdHuvKYgS4xbEzpp6C59B8XGpfq3nKddAEp5dDNwGHA",
+    "label": "👻 OGant",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "GJA1HEbxGnqBhBifH9uQauzXSB53to5rhDrzmKxhSU65",
+    "label": "🧢 Latuche",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "86AEJExyjeNNgcp7GrAvCXTDicf5aGWgoERbXFiG1EdD",
+    "label": "👾 Publix",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "ApRnQN2HkbCn7W2WWiT2FEKvuKJp9LugRyAE1a9Hdz1",
+    "label": "🖤 Solcrow",
+    "type": "tracked",
+    "alerts_on": false
+  },
+  {
+    "address": "7iabBMwmSvS4CFPcjW2XYZY53bUCHzXjCFEFhxeYP4CY",
+    "label": "🙈 Leens",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "4BdKaxN8G6ka4GYtQQWk4G4dZRUTX2vQH9GcXdBREFUk",
+    "label": "💦 Jijo",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "Av3xWHJ5EsoLZag6pr7LKbrGgLRTaykXomDD5kBhL9YQ",
+    "label": "👓 Yolo",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "DfMxre4cKmvogbLrPigxmibVTTQDuzjdXojWzjCXXhzj",
+    "label": "🥩 Euris",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "CyaE1VxvBrahnPWkqm5VsdCvyS2QmNht2UFrKJHga54o",
+    "label": "😺 Cented",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "96sErVjEN7LNJ6Uvj63bdRWZxNuBngj56fnT9biHLKBf",
+    "label": "🍊 Orange",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "215nhcAHjQQGgwpQSJQ7zR26etbjjtVdW74NLzwEgQjP",
+    "label": "🥵 OGAntD",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "8rvAsDKeAcEjEkiZMug9k8v1y8mW6gQQiMobd89Uy7qR",
+    "label": "🎰 Casino",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "JDd3hy3gQn2V982mi1zqhNqUw1GfV2UL6g76STojCJPN",
+    "label": "😬 West",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "BCnqsPEtA1TkgednYEebRpkmwFRJDCjMQcKZMMtEdArc",
+    "label": "🙂 Kreo",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "suqh5sHtr8HyJ7q8scBimULPkPpA557prMG47xCHQfK",
+    "label": "🥤 Cupsey",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "6LChaYRYtEYjLEHhzo4HdEmgNwu2aia8CM8VhR9wn6n7",
+    "label": "🔪 Assasin",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "5pxkp8Rpg7xHekFf7URJ25i4P5ZXVk8hRQUaDKytU5K7",
+    "label": "🐶 Leens 2",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "Bi4rd5FH5bYEN8scZ7wevxNZyNmKHdaBcvewdPFxYdLt",
+    "label": "🪙 Theo",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "BQVz7fQ1WsQmSTMY3umdPEPPTm1sdcBcX9sP7o6kPRmB",
+    "label": "🍽️ Limfork",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "87rRdssFiTJKY4MGARa4G5vQ31hmR7MxSmhzeaJ5AAxJ",
+    "label": "🐺 Dior",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "7NAd2EpYGGeFofpyvgehSXhH5vg6Ry6VRMW2Y6jiqCu1",
+    "label": "🥤 Cupsey 3",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "FxN3VZ4BosL5urG2yoeQ156JSdmavm9K5fdLxjkPmaMR",
+    "label": "🥤 Cupsey 2",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "A3W8psibkTUvjxs4LRscbnjux6TFDXdvD4m4GsGpQ2KJ",
+    "label": "0️⃣ numer0",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2",
+    "label": "🎺 LJC",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "GijFWw4oNyh9ko3FaZforNsi3jk6wDovARpkKahPD4o5",
+    "label": "🖐️ LunarFang",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "4sAUSQFdvWRBxR8UoLBYbw8CcXuwXWxnN8pXa4mtm5nU",
+    "label": "💰 Scharo",
+    "type": "tracked",
+    "alerts_on": false
+  },
+  {
+    "address": "7S3E2L25kr6oN2cMP2GQ5tMEfg8jwcmoYo35vvv8rxhW",
+    "label": "🐶 Case",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "DNfuF1L62WWyW3pNakVkyGGFzVVhj4Yr52jSmdTyeBHm",
+    "label": "🎪 Gake",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "8DGbkGgQewL9mx4aXzZCUChr7hBVXvPK9fYqSqc7Ajpn",
+    "label": "💬 Ban",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "PMJA8UQDyWTFw2Smhyp9jGA6aTaP7jKHR7BPudrgyYN",
+    "label": "🎩 Chester",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke",
+    "label": "⭐ Radiance",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+    "label": "💮 Decu",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "Be24Gbf5KisDk1LcWWZsBn8dvB816By7YzYF5zWZnRR6",
+    "label": "🐧 Chairman",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "G7mfcf5GbZezcBKqcDo5u16TSLARTVxTRSjXxDYbVnaq",
+    "label": "🥷 Dani",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "AuPp4YTMTyqxYXQnHc5KUc6pUuCSsHQpBJhgnD45yqrf",
+    "label": "🥷 Dani 2",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "DUF6CYFg96ryKQkbjGJLdJ5ckYuws8kEVWW42Ti7BRde",
+    "label": "🥷 Dani 3",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "VJSDW6S74YXR4rRR9P4xwhMvLZJQMhrUb8XMFirUsy1",
+    "label": "🫘 Beanz",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "G4ZWrLSqLp5kk8b2KVDafRH3ymv1FvjkpHKiyDbaRp5M",
+    "label": "🫘 Beanz 2",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "CeZbzsqje88U7GCCrAiGUr5BrZrBJ3AkQMyG9aggDiqQ",
+    "label": "🌬️ Jizzy",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "8ZfZWC9UMQB8Tk2Vn93CVijSQHrPUiPzwiirqr6pxve3",
+    "label": "💚 insidOOOr",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "HPZg9ZJcBv1sDFe2QgLr6dDzEGww42hihXuogCwrnwz4",
+    "label": "🐬 Larry 2",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "6XhfFaxsDtSnsLqhP3LpbwLjEjJX2fDKd9cWquZjD8yG",
+    "label": "🐬 Larry 3",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "FixmSpsBa7ew26gWdiqpoMAgKRFgbSXFbGAgfMZw67X",
+    "label": "📞 Marcell",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "286CHN57Km41GsAnDv866WKd6YB6HPSjFgF4rGDJTRLf",
+    "label": "🇨🇳 Chinaman",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "CNudZYFgpbT26fidsiNrWfHeGTBMMeVWqruZXsEkcUPc",
+    "label": "🎪 Gake 3",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "G3gZWqrYkNmYFKYCyfRCNtGuxdyuE2wiYKkZpiZn4WSS",
+    "label": "🎸 Goyim",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "7cQjAvzJsmdePPMk8TiW8hYHHhCfdNtEaaNK3o46YP12",
+    "label": "🍡 Parsiix",
+    "type": "tracked",
+    "alerts_on": true
+  },
+  {
+    "address": "7S5uYhHHtVnapihNpN8SW8sykkUEXQaNoixPMeZmvsnB",
+    "label": "💦 Jijo 2",
+    "type": "tracked",
+    "alerts_on": true
+  }
+]

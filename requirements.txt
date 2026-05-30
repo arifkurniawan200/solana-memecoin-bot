@@ -1,0 +1,14 @@
+# Solana Memecoin Bot Dependencies
+# Install: pip install -r requirements.txt
+
+# Solana SDK
+solders>=0.20
+
+# HTTP
+requests>=2.31
+
+# Base58 encoding (for private key export)
+base58>=2.1
+
+# Optional: for dashboard icon rendering (not required, but nice for terminal)
+# colorama>=0.4
