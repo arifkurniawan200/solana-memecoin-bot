@@ -1,0 +1,87 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests base58 solders
+          pip install flake8
+          
+      - name: Lint with flake8
+        run: |
+          # Stop the build on syntax errors or undefined names
+          flake8 scripts/ --count --select=E9,F63,F7,F82 --show-source --statistics
+          # Warnings as informational (non-blocking)
+          flake8 scripts/ --count --exit-zero --max-complexity=10 --max-line-length=127 --statistics
+          
+  syntax-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests base58 solders
+          
+      - name: Check Python syntax
+        run: |
+          python -m py_compile scripts/auto_buy.py
+          python -m py_compile scripts/auto_scan.py
+          python -m py_compile scripts/dashboard.py
+          python -m py_compile scripts/jupiter_swap.py
+          python -m py_compile scripts/trade_manager.py
+          python -m py_compile scripts/token_analyzer.py
+          python -m py_compile scripts/signal_generator.py
+          python -m py_compile scripts/quick_scan.py
+          python -m py_compile scripts/wallet_monitor.py
+          python -m py_compile config/settings.py
+          
+  security-scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      
+      - name: Check for leaked secrets
+        run: |
+          echo "Scanning for API keys and secrets..."
+          if grep -rn "ghp_" scripts/ config/ 2>/dev/null; then
+            echo "❌ GitHub token found in source!"
+            exit 1
+          fi
+          if grep -rn "sk_live\|sk_test\|PRIVATE.KEY" scripts/ config/ 2>/dev/null; then
+            echo "❌ Stripe/secret key found!"
+            exit 1
+          fi
+          if grep -rn "Cyz3HBERebK" scripts/ config/ 2>/dev/null; then
+            echo "❌ Trading wallet private key found!"
+            exit 1
+          fi
+          echo "✅ No secrets detected"
+          
+          # Check .env and trading_wallet.json are in .gitignore
+          echo "Checking .gitignore..."
+          grep -q "\.env" .gitignore || (echo "❌ .env not in .gitignore" && exit 1)
+          grep -q "trading_wallet\.json" .gitignore || (echo "❌ trading_wallet.json not in .gitignore" && exit 1)
+          echo "✅ .gitignore properly configured"

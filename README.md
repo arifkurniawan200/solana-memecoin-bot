@@ -1,5 +1,11 @@
 # 🤖 Solana Memecoin Sniper Bot
 
+![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat&logo=python&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green)
+![Solana](https://img.shields.io/badge/Solana-Mainnet-9945FF?style=flat&logo=solana&logoColor=white)
+![Jupiter](https://img.shields.io/badge/Jupiter-DEX-00C2FF?style=flat&logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMiIgZmlsbD0id2hpdGUiLz48L3N2Zz4=)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen)
+
 **Auto-scan 98 sniper wallets → deep risk analysis → auto-buy via Jupiter Aggregator → live dashboard.**
 
 A fully automated Solana memecoin trading bot that monitors tracked wallet addresses, analyzes new token purchases in real-time, calculates conviction scores, and executes buys via Jupiter Swap when tokens pass risk filters. Features a live web dashboard for monitoring all activity.
